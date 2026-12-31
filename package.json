@@ -31,7 +31,7 @@
     "@types/gtag.js": "0.0.20",
     "@types/node": "25.9.13",
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.2.0",
+    "eslint-config-prettier": "10.3.0",
     "eslint-plugin-svelte": "3.25.0",
     "globals": "17.15.1",
     "mdsvex": "0.12.8",
